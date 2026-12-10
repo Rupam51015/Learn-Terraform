@@ -1,0 +1,2 @@
+## Create IAM policy withe Terraform
+Create an IAM policy named iampolicy_anita in us-east-1 region using Terraform. It must allow read-only access to the EC2 console, i.e., this policy must allow users to view all instances, AMIs, and snapshots in the Amazon EC2 console.
