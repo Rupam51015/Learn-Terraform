@@ -1,0 +1,2 @@
+## CloudFormation Template Deployment Using Terraform
+Create a CloudFormation stack named nautilus-stack using Terraform. This stack should contain an S3 bucket named nautilus-bucket-122461406 as a resource, and the bucket must have versioning enabled. 
