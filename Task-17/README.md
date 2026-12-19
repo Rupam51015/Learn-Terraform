@@ -1,0 +1,7 @@
+## Setup secretsmanager using terraform
+
+1) The secret name should be datacenter-secret.
+
+2) The secret value should contain a key-value pair with username: admin and password: Namin123.
+
+3) Use Terraform to create the secret in AWS Secrets Manager.
