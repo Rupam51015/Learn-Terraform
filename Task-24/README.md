@@ -1,0 +1,10 @@
+## Setup variable for security group using terraform
+
+For this task, create an AWS Security Group using Terraform with the following requirements:
+
+The Security Group name nautilus-sg should be stored in a variable named KKE_sg.
+
+Note:
+1. The configuration values should be stored in a variables.tf file.
+
+2. The Terraform script should be structured with a main.tf file referencing variables.tf.
